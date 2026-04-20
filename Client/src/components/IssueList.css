@@ -1,0 +1,81 @@
+.issue-list {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.issue-list-header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.issue-table {
+  overflow-x: auto;
+}
+
+.issue-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.issue-table th,
+.issue-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.issue-table th {
+  background: var(--color-bg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-secondary);
+}
+
+.issue-table tr:last-child td {
+  border-bottom: none;
+}
+
+.issue-table tr:hover {
+  background: var(--color-bg);
+}
+
+.issue-title {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.issue-description {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  margin-top: 0.25rem;
+}
+
+.issue-date {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.page-info {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
